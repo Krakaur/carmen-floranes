@@ -1,0 +1,36 @@
+{{ define "main" }}
+<!-- Hero Banner -->
+<div class="hero-banner">
+  <div class="hero-overlay">
+    <h1 class="hero-quote">{{ .Site.Params.subtitle }}</h1>
+  </div>
+</div>
+
+<!-- Bienvenidos -->
+<div class="section-bar">BIENVENIDOS A NUESTRA WEB</div>
+<div class="content-block">
+  <h2>Aviso a los visitantes</h2>
+  <hr>
+  <p>Hacer clic en la liga materias del menú y luego en el nombre de la materia en la que estas inscrito; aquí encontrarás los materiales, ejercicios, fechas importantes del curso así como las calificaciones obtenidas cuando proceda.</p>
+</div>
+
+<!-- Etiquetas -->
+<div class="section-bar">ETIQUETAS</div>
+<div class="tags-block">
+  <span class="tag">innovación</span>
+  <span class="tag">proactividad</span>
+  <span class="tag">explota tu talento !! :)</span>
+</div>
+
+<!-- Novedades -->
+<div class="section-bar">NOVEDADES</div>
+<div class="content-block news-grid">
+  {{ range first 4 (where .Site.RegularPages "Section" "blog") }}
+  <div class="news-item">
+    <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+    <span class="date">{{ .Date.Format "02.01.2006 15:04" }}</span>
+    <p>{{ .Summary | truncate 120 }}</p>
+  </div>
+  {{ end }}
+</div>
+{{ end }}

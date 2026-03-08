@@ -1,0 +1,13 @@
+<footer class="site-footer">
+  <div class="footer-section">
+    <div class="section-bar">CONTACTO</div>
+    <div class="footer-content">
+      <p><strong>{{ .Site.Params.author }}</strong></p>
+      <p>📧 {{ .Site.Params.email }}</p>
+      <p>🏛️ {{ .Site.Params.institution }}</p>
+    </div>
+  </div>
+  <div class="footer-copyright">
+    <p>&copy; {{ now.Year }} {{ .Site.Params.author }}. Todos los derechos reservados.</p>
+  </div>
+</footer>

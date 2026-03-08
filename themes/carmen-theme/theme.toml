@@ -1,0 +1,9 @@
+name = "Carmen Theme"
+license = "MIT"
+licenselink = ""
+description = "Tema personalizado para el sitio educativo de Carmen Floranes"
+tags = ["education", "simple", "responsive"]
+
+[author]
+  name = "Wintermute"
+  homepage = "https://github.com/Krakaur"

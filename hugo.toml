@@ -1,0 +1,38 @@
+baseURL = "https://krakaur.github.io/carmen-floranes/"
+languageCode = "es-mx"
+title = "Carmen-Floranes"
+theme = "carmen-theme"
+
+[params]
+  subtitle = "Me lo contaron y lo olvidé; lo vi y lo entendí; lo hice y lo aprendí."
+  email = "carmenfloranes@hotmail.com"
+  author = "Carmen Floranes"
+  institution = "Instituto Tecnológico de La Paz"
+  description = "Recursos educativos y materiales didácticos para estudiantes del ITLP"
+
+[menu]
+  [[menu.main]]
+    name = "Inicio"
+    url = "/"
+    weight = 1
+  [[menu.main]]
+    name = "Materias"
+    url = "/materias/"
+    weight = 2
+  [[menu.main]]
+    name = "Nosotros"
+    url = "/nosotros/"
+    weight = 3
+  [[menu.main]]
+    name = "Contáctanos"
+    url = "/contactanos/"
+    weight = 4
+  [[menu.main]]
+    name = "Blog"
+    url = "/blog/"
+    weight = 5
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true

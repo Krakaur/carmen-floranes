@@ -1,0 +1,22 @@
+{{ define "main" }}
+<div class="page-content">
+  {{ if .Content }}
+  <div class="content-block">
+    {{ .Content }}
+  </div>
+  {{ end }}
+
+  {{ $pages := .Pages }}
+  {{ if $pages }}
+  <div class="content-block">
+    {{ range $pages }}
+    <div class="list-item">
+      <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+      {{ if .Params.description }}<p>{{ .Params.description }}</p>{{ end }}
+      {{ if not .Date.IsZero }}<span class="date">{{ .Date.Format "02.01.2006" }}</span>{{ end }}
+    </div>
+    {{ end }}
+  </div>
+  {{ end }}
+</div>
+{{ end }}

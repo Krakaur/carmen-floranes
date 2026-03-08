@@ -1,0 +1,11 @@
+<header class="site-header">
+  <div class="header-inner">
+    <a href="{{ "" | relURL }}" class="site-logo">CARMEN-FLORANES</a>
+    <nav class="main-nav">
+      {{ range .Site.Menus.main }}
+        <a href="{{ .URL | relURL }}" class="{{ if $.IsMenuCurrent "main" . }}active{{ end }}">{{ .Name }}</a>
+      {{ end }}
+    </nav>
+    <button class="menu-toggle" aria-label="Menú">☰</button>
+  </div>
+</header>

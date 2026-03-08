@@ -1,0 +1,20 @@
+{{ define "main" }}
+<div class="page-content">
+  {{ if .Params.breadcrumb }}
+  <div class="breadcrumb">
+    {{ range .Params.breadcrumb }}
+      <a href="{{ .url }}">{{ .name }}</a> &gt;
+    {{ end }}
+    <span>{{ .Title }}</span>
+  </div>
+  {{ end }}
+
+  <div class="content-block">
+    <h1 class="page-title">{{ .Title }}</h1>
+    {{ if not .Date.IsZero }}
+    <span class="date">{{ .Date.Format "02.01.2006 15:04" }}</span>
+    {{ end }}
+    {{ .Content }}
+  </div>
+</div>
+{{ end }}
